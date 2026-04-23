@@ -44,3 +44,34 @@
         <tbody id="memberTable"></tbody>
     </table>
 </div>
+
+
+<!-- JavaScript -->
+<script>
+    let members = [
+        { nama: "Reyzak", email: "Reyzak@email.com", minat: "Web Development" },
+        { nama: "Axel", email: "Axel@email.com", minat: "Cyber Security" },
+        { nama: "Reizy", email: "Reizy@email.com", minat: "Mobile Development" },
+        { nama: "Ryzen", email: "Ryzen@email.com", minat: "Data Science"}
+    ];
+    
+    function tampilkanData() {
+        let table = document.getElementById("memberTable");
+        table.innerHTML = "";
+    
+        members.forEach(data => {
+            table.innerHTML += `
+                <tr>
+                    <td>${data.nama}</td>
+                    <td>${data.email}</td>
+                    <td>${data.minat}</td>
+                </tr>
+            `;
+        });
+    }
+    
+    tampilkanData();
+    </script>
+    
+    </body>
+    </html>
